@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:49:46+00:00",
+  "generated_at": "2026-12-10T14:25:10+00:00",
   "output_dir": "/home/runner/work/0-CARBON-THU/0-CARBON-THU/site",
-  "archive_records": 432,
+  "archive_records": 439,
   "reports": [
     {
       "type": "daily",
@@ -34,8 +34,8 @@
   "dashboard_counts": {
     "domestic_parks": 67,
     "international_cases": 12,
-    "archive_records": 431,
-    "archive_records_total": 432,
+    "archive_records": 438,
+    "archive_records_total": 439,
     "duplicates_collapsed": 0,
     "excluded_low_relevance": 1,
     "required_fields": 50,
