@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T05:47:08+00:00",
+  "generated_at": "2026-12-18T05:16:18+00:00",
   "output_dir": "/home/runner/work/0-CARBON-THU/0-CARBON-THU/site",
-  "archive_records": 465,
+  "archive_records": 468,
   "reports": [
     {
       "type": "daily",
@@ -14,7 +14,7 @@
     },
     {
       "type": "weekly",
-      "date": "2026-12-28",
+      "date": "2027-01-01",
       "html": "reports/weekly-latest.html",
       "markdown": "reports/weekly-latest.md",
       "json": "reports/weekly-latest.json",
@@ -34,8 +34,8 @@
   "dashboard_counts": {
     "domestic_parks": 67,
     "international_cases": 12,
-    "archive_records": 464,
-    "archive_records_total": 465,
+    "archive_records": 467,
+    "archive_records_total": 468,
     "duplicates_collapsed": 0,
     "excluded_low_relevance": 1,
     "required_fields": 50,
