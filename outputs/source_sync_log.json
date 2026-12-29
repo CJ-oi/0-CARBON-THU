@@ -1,8 +1,8 @@
 {
   "merge": {
-    "added": 3,
+    "added": 2,
     "updated": 0,
-    "unchanged": 37,
+    "unchanged": 38,
     "total": 513,
     "duplicates_collapsed": 2,
     "included": 512,
@@ -18,8 +18,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.06,
-      "attempted_at": "2026-12-28T16:43:46+00:00",
+      "elapsed_seconds": 1.57,
+      "attempted_at": "2026-12-29T01:49:07+00:00",
       "error": ""
     },
     {
@@ -31,8 +31,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 0.34,
-      "attempted_at": "2026-12-28T16:43:47+00:00",
+      "elapsed_seconds": 0.04,
+      "attempted_at": "2026-12-29T01:49:07+00:00",
       "error": ""
     },
     {
@@ -44,8 +44,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 0.77,
-      "attempted_at": "2026-12-28T16:43:48+00:00",
+      "elapsed_seconds": 1.19,
+      "attempted_at": "2026-12-29T01:49:08+00:00",
       "error": ""
     },
     {
@@ -57,8 +57,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 2.9,
-      "attempted_at": "2026-12-28T16:43:51+00:00",
+      "elapsed_seconds": 2.23,
+      "attempted_at": "2026-12-29T01:49:11+00:00",
       "error": ""
     },
     {
@@ -70,8 +70,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 0.41,
-      "attempted_at": "2026-12-28T16:43:52+00:00",
+      "elapsed_seconds": 0.66,
+      "attempted_at": "2026-12-29T01:49:12+00:00",
       "error": ""
     },
     {
@@ -90,8 +90,8 @@
           "reason": "含实施或量化线索"
         }
       ],
-      "elapsed_seconds": 2.92,
-      "attempted_at": "2026-12-28T16:43:55+00:00",
+      "elapsed_seconds": 7.48,
+      "attempted_at": "2026-12-29T01:49:20+00:00",
       "error": ""
     },
     {
@@ -116,19 +116,19 @@
           "reason": "命中“经济技术开发区”；弱相关“比选公告”；含实施或量化线索；来自园区公开来源"
         }
       ],
-      "elapsed_seconds": 8.76,
-      "attempted_at": "2026-12-28T16:44:04+00:00",
+      "elapsed_seconds": 12.03,
+      "attempted_at": "2026-12-29T01:49:32+00:00",
       "error": ""
     },
     {
       "source_id": "SRC008",
       "source_name": "甘肃省发展改革委",
       "start_url": "https://fzgg.gansu.gov.cn/",
-      "status": "skipped_quarantine",
+      "status": "failed",
       "records": 0,
       "elapsed_seconds": 0,
-      "attempted_at": "2026-12-28T16:44:04+00:00",
-      "error": "source is quarantined and awaiting scheduled retest"
+      "attempted_at": "2026-12-29T01:49:34+00:00",
+      "error": "HTTPError: HTTP Error 412: Precondition Failed"
     },
     {
       "source_id": "SRC009",
@@ -152,8 +152,8 @@
           "reason": "未命中零碳园区核心主题"
         }
       ],
-      "elapsed_seconds": 4.82,
-      "attempted_at": "2026-12-28T16:44:09+00:00",
+      "elapsed_seconds": 6.03,
+      "attempted_at": "2026-12-29T01:49:40+00:00",
       "error": ""
     },
     {
@@ -165,8 +165,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 3.98,
-      "attempted_at": "2026-12-28T16:44:13+00:00",
+      "elapsed_seconds": 7.34,
+      "attempted_at": "2026-12-29T01:49:48+00:00",
       "error": ""
     },
     {
@@ -178,8 +178,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 0.79,
-      "attempted_at": "2026-12-28T16:44:15+00:00",
+      "elapsed_seconds": 0.36,
+      "attempted_at": "2026-12-29T01:49:48+00:00",
       "error": ""
     },
     {
@@ -191,8 +191,8 @@
       "records": 2,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.58,
-      "attempted_at": "2026-12-28T16:44:16+00:00",
+      "elapsed_seconds": 1.12,
+      "attempted_at": "2026-12-29T01:49:50+00:00",
       "error": ""
     },
     {
@@ -204,8 +204,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.4,
-      "attempted_at": "2026-12-28T16:44:18+00:00",
+      "elapsed_seconds": 1.67,
+      "attempted_at": "2026-12-29T01:49:52+00:00",
       "error": ""
     },
     {
@@ -215,7 +215,7 @@
       "status": "skipped_quarantine",
       "records": 0,
       "elapsed_seconds": 0,
-      "attempted_at": "2026-12-28T16:44:18+00:00",
+      "attempted_at": "2026-12-29T01:49:52+00:00",
       "error": "source is quarantined and awaiting scheduled retest"
     },
     {
@@ -234,20 +234,20 @@
           "reason": "命中“经开区”；弱相关“智能经济”；来自园区公开来源"
         }
       ],
-      "elapsed_seconds": 6.58,
-      "attempted_at": "2026-12-28T16:44:25+00:00",
+      "elapsed_seconds": 10.48,
+      "attempted_at": "2026-12-29T01:50:03+00:00",
       "error": ""
     }
   ],
   "source_health": {
-    "updated_at": "2026-12-28T16:44:25+00:00",
+    "updated_at": "2026-12-29T01:50:03+00:00",
     "sources": {
       "SRC001": {
         "source_name": "国家发展改革委—发展改革工作",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:46+00:00",
-        "last_success": "2026-12-28T16:43:46+00:00",
+        "last_attempt": "2026-12-29T01:49:07+00:00",
+        "last_success": "2026-12-29T01:49:07+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.ndrc.gov.cn/fggz/"
@@ -256,8 +256,8 @@
         "source_name": "国家发展改革委—政策通知",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:47+00:00",
-        "last_success": "2026-12-28T16:43:47+00:00",
+        "last_attempt": "2026-12-29T01:49:07+00:00",
+        "last_success": "2026-12-29T01:49:07+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/"
@@ -266,8 +266,8 @@
         "source_name": "国家能源局",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:48+00:00",
-        "last_success": "2026-12-28T16:43:48+00:00",
+        "last_attempt": "2026-12-29T01:49:08+00:00",
+        "last_success": "2026-12-29T01:49:08+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.nea.gov.cn/"
@@ -276,8 +276,8 @@
         "source_name": "工业和信息化部",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:51+00:00",
-        "last_success": "2026-12-28T16:43:51+00:00",
+        "last_attempt": "2026-12-29T01:49:11+00:00",
+        "last_success": "2026-12-29T01:49:11+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.miit.gov.cn/"
@@ -286,8 +286,8 @@
         "source_name": "商务部—开发区工作",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:52+00:00",
-        "last_success": "2026-12-28T16:43:52+00:00",
+        "last_attempt": "2026-12-29T01:49:12+00:00",
+        "last_success": "2026-12-29T01:49:12+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.mofcom.gov.cn/"
@@ -296,8 +296,8 @@
         "source_name": "北京市发展改革委",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:43:55+00:00",
-        "last_success": "2026-12-28T16:43:55+00:00",
+        "last_attempt": "2026-12-29T01:49:20+00:00",
+        "last_success": "2026-12-29T01:49:20+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://fgw.beijing.gov.cn/"
@@ -306,8 +306,8 @@
         "source_name": "北京经济技术开发区",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:04+00:00",
-        "last_success": "2026-12-28T16:44:04+00:00",
+        "last_attempt": "2026-12-29T01:49:32+00:00",
+        "last_success": "2026-12-29T01:49:32+00:00",
         "last_record_count": 26,
         "last_error": "",
         "start_url": "https://kfqgw.beijing.gov.cn/zwgkkfq/"
@@ -315,8 +315,8 @@
       "SRC008": {
         "source_name": "甘肃省发展改革委",
         "status": "quarantined",
-        "consecutive_failures": 25,
-        "last_attempt": "2026-12-22T00:29:56+00:00",
+        "consecutive_failures": 26,
+        "last_attempt": "2026-12-29T01:49:34+00:00",
         "last_success": null,
         "last_record_count": 0,
         "last_error": "HTTPError: HTTP Error 412: Precondition Failed",
@@ -326,8 +326,8 @@
         "source_name": "广东省发展改革委",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:09+00:00",
-        "last_success": "2026-12-28T16:44:09+00:00",
+        "last_attempt": "2026-12-29T01:49:40+00:00",
+        "last_success": "2026-12-29T01:49:40+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://drc.gd.gov.cn/"
@@ -336,8 +336,8 @@
         "source_name": "福建省工业和信息化厅",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:13+00:00",
-        "last_success": "2026-12-28T16:44:13+00:00",
+        "last_attempt": "2026-12-29T01:49:48+00:00",
+        "last_success": "2026-12-29T01:49:48+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/"
@@ -346,8 +346,8 @@
         "source_name": "中国政府网—政策",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:15+00:00",
-        "last_success": "2026-12-28T16:44:15+00:00",
+        "last_attempt": "2026-12-29T01:49:48+00:00",
+        "last_success": "2026-12-29T01:49:48+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.gov.cn/zhengce/"
@@ -356,8 +356,8 @@
         "source_name": "生态环境部",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:16+00:00",
-        "last_success": "2026-12-28T16:44:16+00:00",
+        "last_attempt": "2026-12-29T01:49:50+00:00",
+        "last_success": "2026-12-29T01:49:50+00:00",
         "last_record_count": 2,
         "last_error": "",
         "start_url": "https://www.mee.gov.cn/"
@@ -366,8 +366,8 @@
         "source_name": "天津经济技术开发区—建设动态",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:18+00:00",
-        "last_success": "2026-12-28T16:44:18+00:00",
+        "last_attempt": "2026-12-29T01:49:52+00:00",
+        "last_success": "2026-12-29T01:49:52+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.teda.gov.cn/contents/13/99411.html"
@@ -386,8 +386,8 @@
         "source_name": "北京经济技术开发区—工作动态",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-28T16:44:25+00:00",
-        "last_success": "2026-12-28T16:44:25+00:00",
+        "last_attempt": "2026-12-29T01:50:03+00:00",
+        "last_success": "2026-12-29T01:50:03+00:00",
         "last_record_count": 12,
         "last_error": "",
         "start_url": "https://kfqgw.beijing.gov.cn/ywdt/gzdt/"
