@@ -1,11 +1,11 @@
 {
   "merge": {
-    "added": 3,
-    "updated": 0,
-    "unchanged": 40,
-    "total": 516,
-    "duplicates_collapsed": 3,
-    "included": 515,
+    "added": 6,
+    "updated": 5,
+    "unchanged": 30,
+    "total": 520,
+    "duplicates_collapsed": 2,
+    "included": 519,
     "excluded_low_relevance": 1
   },
   "source_logs": [
@@ -14,12 +14,19 @@
       "source_name": "国家发展改革委—发展改革工作",
       "start_url": "https://www.ndrc.gov.cn/fggz/",
       "status": "ok",
-      "candidates": 0,
+      "candidates": 1,
       "records": 0,
-      "rejected_low_relevance": 0,
-      "rejected_examples": [],
-      "elapsed_seconds": 1.7,
-      "attempted_at": "2026-12-29T23:31:59+00:00",
+      "rejected_low_relevance": 1,
+      "rejected_examples": [
+        {
+          "title": "2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
+          "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+          "score": -3,
+          "reason": "含实施或量化线索；缺少园区或降碳直接语义"
+        }
+      ],
+      "elapsed_seconds": 1.08,
+      "attempted_at": "2026-12-30T06:12:38+00:00",
       "error": ""
     },
     {
@@ -27,9 +34,9 @@
       "source_name": "国家发展改革委—政策通知",
       "start_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
       "status": "ok",
-      "candidates": 2,
+      "candidates": 3,
       "records": 0,
-      "rejected_low_relevance": 2,
+      "rejected_low_relevance": 3,
       "rejected_examples": [
         {
           "title": "关于2027年实施大规模设备更新和消费品以旧换新政策的通知(发改环资〔2026〕1897号)",
@@ -42,10 +49,16 @@
           "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261229_1410922.html",
           "score": -5,
           "reason": "缺少园区或降碳直接语义"
+        },
+        {
+          "title": "专家解读文章之二 | 推动设备更新提质增效更好支撑扩内需促转型惠民生保安全",
+          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261230_1410928.html",
+          "score": -1,
+          "reason": "含实施或量化线索；国家级规则来源；缺少园区或降碳直接语义"
         }
       ],
-      "elapsed_seconds": 0.84,
-      "attempted_at": "2026-12-29T23:32:00+00:00",
+      "elapsed_seconds": 1.19,
+      "attempted_at": "2026-12-30T06:12:40+00:00",
       "error": ""
     },
     {
@@ -57,8 +70,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.25,
-      "attempted_at": "2026-12-29T23:32:02+00:00",
+      "elapsed_seconds": 1.26,
+      "attempted_at": "2026-12-30T06:12:41+00:00",
       "error": ""
     },
     {
@@ -70,8 +83,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.81,
-      "attempted_at": "2026-12-29T23:32:04+00:00",
+      "elapsed_seconds": 2.42,
+      "attempted_at": "2026-12-30T06:12:44+00:00",
       "error": ""
     },
     {
@@ -83,8 +96,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 0.87,
-      "attempted_at": "2026-12-29T23:32:05+00:00",
+      "elapsed_seconds": 1.96,
+      "attempted_at": "2026-12-30T06:12:46+00:00",
       "error": ""
     },
     {
@@ -103,8 +116,8 @@
           "reason": "含实施或量化线索"
         }
       ],
-      "elapsed_seconds": 3.02,
-      "attempted_at": "2026-12-29T23:32:08+00:00",
+      "elapsed_seconds": 6.29,
+      "attempted_at": "2026-12-30T06:12:53+00:00",
       "error": ""
     },
     {
@@ -112,19 +125,12 @@
       "source_name": "北京经济技术开发区",
       "start_url": "https://kfqgw.beijing.gov.cn/zwgkkfq/",
       "status": "ok",
-      "candidates": 29,
-      "records": 28,
-      "rejected_low_relevance": 1,
-      "rejected_examples": [
-        {
-          "title": "北京经济技术开发区2027年四下抽样调查服务项目比选公告",
-          "url": "https://kfqgw.beijing.gov.cn/zwgkkfq/tzgg/202612/t20261228_5024110.html",
-          "score": 2,
-          "reason": "命中“经济技术开发区”；弱相关“比选公告”；含实施或量化线索；来自园区公开来源"
-        }
-      ],
-      "elapsed_seconds": 7.9,
-      "attempted_at": "2026-12-29T23:32:17+00:00",
+      "candidates": 25,
+      "records": 25,
+      "rejected_low_relevance": 0,
+      "rejected_examples": [],
+      "elapsed_seconds": 14.17,
+      "attempted_at": "2026-12-30T06:13:07+00:00",
       "error": ""
     },
     {
@@ -134,7 +140,7 @@
       "status": "skipped_quarantine",
       "records": 0,
       "elapsed_seconds": 0,
-      "attempted_at": "2026-12-29T23:32:17+00:00",
+      "attempted_at": "2026-12-30T06:13:07+00:00",
       "error": "source is quarantined and awaiting scheduled retest"
     },
     {
@@ -159,8 +165,8 @@
           "reason": "未命中零碳园区核心主题"
         }
       ],
-      "elapsed_seconds": 7.33,
-      "attempted_at": "2026-12-29T23:32:24+00:00",
+      "elapsed_seconds": 6.49,
+      "attempted_at": "2026-12-30T06:13:14+00:00",
       "error": ""
     },
     {
@@ -172,8 +178,8 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 3.27,
-      "attempted_at": "2026-12-29T23:32:28+00:00",
+      "elapsed_seconds": 4.08,
+      "attempted_at": "2026-12-30T06:13:18+00:00",
       "error": ""
     },
     {
@@ -181,12 +187,19 @@
       "source_name": "中国政府网—政策",
       "start_url": "https://www.gov.cn/zhengce/",
       "status": "ok",
-      "candidates": 0,
+      "candidates": 1,
       "records": 0,
-      "rejected_low_relevance": 0,
-      "rejected_examples": [],
-      "elapsed_seconds": 1.13,
-      "attempted_at": "2026-12-29T23:32:29+00:00",
+      "rejected_low_relevance": 1,
+      "rejected_examples": [
+        {
+          "title": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+          "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm",
+          "score": -5,
+          "reason": "缺少园区或降碳直接语义"
+        }
+      ],
+      "elapsed_seconds": 1.08,
+      "attempted_at": "2026-12-30T06:13:20+00:00",
       "error": ""
     },
     {
@@ -198,8 +211,8 @@
       "records": 3,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 2.57,
-      "attempted_at": "2026-12-29T23:32:32+00:00",
+      "elapsed_seconds": 2.42,
+      "attempted_at": "2026-12-30T06:13:22+00:00",
       "error": ""
     },
     {
@@ -211,29 +224,35 @@
       "records": 0,
       "rejected_low_relevance": 0,
       "rejected_examples": [],
-      "elapsed_seconds": 1.23,
-      "attempted_at": "2026-12-29T23:32:34+00:00",
+      "elapsed_seconds": 1.39,
+      "attempted_at": "2026-12-30T06:13:24+00:00",
       "error": ""
     },
     {
       "source_id": "SRC014",
       "source_name": "上海临港集团—新片区动态",
       "start_url": "https://www.shlingang.com/lg1/lingangjituan/xwzx/focusnewarea/",
-      "status": "skipped_quarantine",
+      "status": "failed",
       "records": 0,
       "elapsed_seconds": 0,
-      "attempted_at": "2026-12-29T23:32:34+00:00",
-      "error": "source is quarantined and awaiting scheduled retest"
+      "attempted_at": "2026-12-30T06:13:30+00:00",
+      "error": "HTTPError: HTTP Error 504: Gateway Time-out"
     },
     {
       "source_id": "SRC015",
       "source_name": "北京经济技术开发区—工作动态",
       "start_url": "https://kfqgw.beijing.gov.cn/ywdt/gzdt/",
       "status": "ok",
-      "candidates": 13,
-      "records": 12,
-      "rejected_low_relevance": 1,
+      "candidates": 15,
+      "records": 13,
+      "rejected_low_relevance": 2,
       "rejected_examples": [
+        {
+          "title": "经开区元旦消费券12月31日开始发放 单笔订单最高减2000元",
+          "url": "https://kfqgw.beijing.gov.cn/ywdt/gzdt/202612/t20261228_5023664.html",
+          "score": -1,
+          "reason": "命中“经开区”；弱相关“消费券”；来自园区公开来源"
+        },
         {
           "title": "北京经开区深入实施人工智能+行动 到2030年智能经济产业规模突破4000亿元",
           "url": "https://kfqgw.beijing.gov.cn/ywdt/gzdt/202612/t20261221_5007486.html",
@@ -241,20 +260,20 @@
           "reason": "命中“经开区”；弱相关“智能经济”；来自园区公开来源"
         }
       ],
-      "elapsed_seconds": 7.26,
-      "attempted_at": "2026-12-29T23:32:41+00:00",
+      "elapsed_seconds": 10.01,
+      "attempted_at": "2026-12-30T06:13:40+00:00",
       "error": ""
     }
   ],
   "source_health": {
-    "updated_at": "2026-12-29T23:32:41+00:00",
+    "updated_at": "2026-12-30T06:13:40+00:00",
     "sources": {
       "SRC001": {
         "source_name": "国家发展改革委—发展改革工作",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:31:59+00:00",
-        "last_success": "2026-12-29T23:31:59+00:00",
+        "last_attempt": "2026-12-30T06:12:38+00:00",
+        "last_success": "2026-12-30T06:12:38+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.ndrc.gov.cn/fggz/"
@@ -263,8 +282,8 @@
         "source_name": "国家发展改革委—政策通知",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:00+00:00",
-        "last_success": "2026-12-29T23:32:00+00:00",
+        "last_attempt": "2026-12-30T06:12:40+00:00",
+        "last_success": "2026-12-30T06:12:40+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/"
@@ -273,8 +292,8 @@
         "source_name": "国家能源局",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:02+00:00",
-        "last_success": "2026-12-29T23:32:02+00:00",
+        "last_attempt": "2026-12-30T06:12:41+00:00",
+        "last_success": "2026-12-30T06:12:41+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.nea.gov.cn/"
@@ -283,8 +302,8 @@
         "source_name": "工业和信息化部",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:04+00:00",
-        "last_success": "2026-12-29T23:32:04+00:00",
+        "last_attempt": "2026-12-30T06:12:44+00:00",
+        "last_success": "2026-12-30T06:12:44+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.miit.gov.cn/"
@@ -293,8 +312,8 @@
         "source_name": "商务部—开发区工作",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:05+00:00",
-        "last_success": "2026-12-29T23:32:05+00:00",
+        "last_attempt": "2026-12-30T06:12:46+00:00",
+        "last_success": "2026-12-30T06:12:46+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.mofcom.gov.cn/"
@@ -303,8 +322,8 @@
         "source_name": "北京市发展改革委",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:08+00:00",
-        "last_success": "2026-12-29T23:32:08+00:00",
+        "last_attempt": "2026-12-30T06:12:53+00:00",
+        "last_success": "2026-12-30T06:12:53+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://fgw.beijing.gov.cn/"
@@ -313,9 +332,9 @@
         "source_name": "北京经济技术开发区",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:17+00:00",
-        "last_success": "2026-12-29T23:32:17+00:00",
-        "last_record_count": 28,
+        "last_attempt": "2026-12-30T06:13:07+00:00",
+        "last_success": "2026-12-30T06:13:07+00:00",
+        "last_record_count": 25,
         "last_error": "",
         "start_url": "https://kfqgw.beijing.gov.cn/zwgkkfq/"
       },
@@ -333,8 +352,8 @@
         "source_name": "广东省发展改革委",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:24+00:00",
-        "last_success": "2026-12-29T23:32:24+00:00",
+        "last_attempt": "2026-12-30T06:13:14+00:00",
+        "last_success": "2026-12-30T06:13:14+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://drc.gd.gov.cn/"
@@ -343,8 +362,8 @@
         "source_name": "福建省工业和信息化厅",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:28+00:00",
-        "last_success": "2026-12-29T23:32:28+00:00",
+        "last_attempt": "2026-12-30T06:13:18+00:00",
+        "last_success": "2026-12-30T06:13:18+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/"
@@ -353,8 +372,8 @@
         "source_name": "中国政府网—政策",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:29+00:00",
-        "last_success": "2026-12-29T23:32:29+00:00",
+        "last_attempt": "2026-12-30T06:13:20+00:00",
+        "last_success": "2026-12-30T06:13:20+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.gov.cn/zhengce/"
@@ -363,8 +382,8 @@
         "source_name": "生态环境部",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:32+00:00",
-        "last_success": "2026-12-29T23:32:32+00:00",
+        "last_attempt": "2026-12-30T06:13:22+00:00",
+        "last_success": "2026-12-30T06:13:22+00:00",
         "last_record_count": 3,
         "last_error": "",
         "start_url": "https://www.mee.gov.cn/"
@@ -373,8 +392,8 @@
         "source_name": "天津经济技术开发区—建设动态",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:34+00:00",
-        "last_success": "2026-12-29T23:32:34+00:00",
+        "last_attempt": "2026-12-30T06:13:24+00:00",
+        "last_success": "2026-12-30T06:13:24+00:00",
         "last_record_count": 0,
         "last_error": "",
         "start_url": "https://www.teda.gov.cn/contents/13/99411.html"
@@ -382,8 +401,8 @@
       "SRC014": {
         "source_name": "上海临港集团—新片区动态",
         "status": "quarantined",
-        "consecutive_failures": 23,
-        "last_attempt": "2026-12-23T05:55:44+00:00",
+        "consecutive_failures": 24,
+        "last_attempt": "2026-12-30T06:13:30+00:00",
         "last_success": "2026-09-01T00:36:30+00:00",
         "last_record_count": 0,
         "last_error": "HTTPError: HTTP Error 504: Gateway Time-out",
@@ -393,9 +412,9 @@
         "source_name": "北京经济技术开发区—工作动态",
         "status": "healthy",
         "consecutive_failures": 0,
-        "last_attempt": "2026-12-29T23:32:41+00:00",
-        "last_success": "2026-12-29T23:32:41+00:00",
-        "last_record_count": 12,
+        "last_attempt": "2026-12-30T06:13:40+00:00",
+        "last_success": "2026-12-30T06:13:40+00:00",
+        "last_record_count": 13,
         "last_error": "",
         "start_url": "https://kfqgw.beijing.gov.cn/ywdt/gzdt/"
       }
